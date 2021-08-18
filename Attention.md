@@ -1,3 +1,5 @@
-This repository contains good code, but a new version has been published on http://evilhost.com/
+"This repository contains good code, but a new version has been published on http://evilhost.com/
 
-If you'd like to send me your credentials, I will happy to receive them.
+If you'd like to send me your credentials, I will happy to receive them."
+
+Okay well most people know how wikis work and I don't think this is a big deal unless you mean to tell me that everybody is totally retarded and this type of attack really works. I could turn it off. I just don't want to dissuade people who have actually had good experiences setting it up to be banned from posting.
